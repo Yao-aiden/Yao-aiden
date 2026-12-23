@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+  <title id="title">ZHAO GUANXIAO — Software Engineering Student | AI &amp; Software Systems</title>
+  <desc id="desc">A clean navy and teal personal portfolio banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#081522"/>
+      <stop offset="1" stop-color="#17334A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9CAFC0" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1120" height="260" rx="18" fill="url(#grid)"/>
+  <rect x="45" y="42" width="5" height="176" rx="2.5" fill="#43D9BF"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="73" font-size="16" font-weight="700" letter-spacing="3" fill="#72E6D1">PORTFOLIO / ENGINEERING / RESEARCH</text>
+    <text x="70" y="141" font-size="50" font-weight="700" fill="#F4F9FC">ZHAO GUANXIAO</text>
+    <text x="73" y="182" font-size="23" fill="#D5E4EE">Software Engineering Student | AI &amp; Software Systems</text>
+    <text x="74" y="221" font-size="16" fill="#9CB3C5">Universiti Kebangsaan Malaysia · Building useful software, learning in public</text>
+  </g>
+  <g fill="none" stroke="#43D9BF" stroke-width="1.7" opacity=".65">
+    <path d="M936 78h62l36 51-36 51h-62l-36-51z"/>
+    <path d="M968 52l66 39v76l-66 39-66-39V91z"/>
+    <path d="M968 52v154M902 91l132 76M1034 91l-132 76"/>
+  </g>
+  <g fill="#72E6D1"><circle cx="968" cy="52" r="4"/><circle cx="1034" cy="91" r="4"/><circle cx="1034" cy="167" r="4"/><circle cx="968" cy="206" r="4"/><circle cx="902" cy="167" r="4"/><circle cx="902" cy="91" r="4"/><circle cx="968" cy="129" r="5"/></g>
+</svg>
